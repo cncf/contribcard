@@ -45,3 +45,6 @@ walkdir = "2.5.0"
 [build-dependencies]
 anyhow = "1.0.104"
 which = "8.0.6"
+
+[dev-dependencies]
+tokio = { version = "1.54.1", features = ["time"] }
